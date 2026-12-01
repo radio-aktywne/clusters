@@ -36,6 +36,7 @@ spec:
             - https://nagrania.radioaktywne.pl/auth/callback
             - https://operacje.radioaktywne.pl/auth/callback
             - https://playlisty.radioaktywne.pl/auth/callback
+            - https://redakcja.radioaktywne.pl/auth/callback
             - https://sesja.radioaktywne.pl/auth/callback
             - https://sso.radioaktywne.pl/auth/callback
             - https://start.radioaktywne.pl/auth/callback
@@ -50,6 +51,7 @@ spec:
             - https://jasmine.k8s.radioaktywne.pl/auth/callback
             - https://lotus.k8s.radioaktywne.pl/auth/callback
             - https://magnolia.k8s.radioaktywne.pl/auth/callback
+            - https://peony.k8s.radioaktywne.pl/auth/callback
             - https://poppy.k8s.radioaktywne.pl/auth/callback
             - https://sunflower.k8s.radioaktywne.pl/auth/callback
             - https://tulip.k8s.radioaktywne.pl/auth/callback

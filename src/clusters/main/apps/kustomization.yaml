@@ -10,10 +10,12 @@ resources:
   - lotus/lotus.yaml
   - magnolia/magnolia.yaml
   - orchid/orchid.yaml
+  - peony/peony.yaml
   - podinfo/podinfo.yaml
   - poppy/poppy.yaml
   - sunflower/sunflower.yaml
   - tulip/tulip.yaml
+  - violet/violet.yaml
 # Apply patches for common configurations
 patches:
   # Set patch to add labels to all resources in nested Kustomizations

@@ -35,6 +35,7 @@ spec:
           - https://nagrania.radioaktywne.pl
           - https://operacje.radioaktywne.pl
           - https://playlisty.radioaktywne.pl
+          - https://redakcja.radioaktywne.pl
           - https://start.radioaktywne.pl
           - https://studio.radioaktywne.pl
           - https://transmisja.radioaktywne.pl
@@ -43,6 +44,7 @@ spec:
           - https://jasmine.k8s.radioaktywne.pl
           - https://lotus.k8s.radioaktywne.pl
           - https://magnolia.k8s.radioaktywne.pl
+          - https://peony.k8s.radioaktywne.pl
           - https://poppy.k8s.radioaktywne.pl
           - https://sunflower.k8s.radioaktywne.pl
           - https://tulip.k8s.radioaktywne.pl

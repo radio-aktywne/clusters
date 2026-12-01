@@ -40,6 +40,9 @@ spec:
         - emoji: 📅
           name: Operacje
           url: https://operacje.radioaktywne.pl
+        - emoji: 📝
+          name: Redakcja
+          url: https://redakcja.radioaktywne.pl
       debug: false
       urls:
         orchid:
