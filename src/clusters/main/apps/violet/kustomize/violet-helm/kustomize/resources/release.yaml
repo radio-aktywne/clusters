@@ -19,3 +19,8 @@ spec:
   values:
     violet:
       debug: false
+      urls:
+        quokka:
+          host: stream.radioaktywne.pl
+          port: null
+          scheme: https
