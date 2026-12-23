@@ -19,28 +19,36 @@ spec:
   values:
     sunflower:
       apps:
-        - emoji: 🎤
+        - color: ra-red
+          emoji: 🎤
           name: Studio
           url: https://studio.radioaktywne.pl
-        - emoji: 🎭
+        - color: ra-red
+          emoji: 🎭
           name: Audycje
           url: https://audycje.radioaktywne.pl
-        - emoji: 💽
-          name: Playlisty
-          url: https://playlisty.radioaktywne.pl
-        - emoji: 📼
+        - color: ra-blue
+          emoji: 📼
           name: Archiwum
           url: https://archiwum.radioaktywne.pl
-        - emoji: 🛋️
+        - color: ra-blue
+          emoji: 🛋️
           name: Nagrania
           url: https://nagrania.radioaktywne.pl
-        - emoji: 🧼
+        - color: ra-green
+          emoji: 💽
+          name: Playlisty
+          url: https://playlisty.radioaktywne.pl
+        - color: ra-green
+          emoji: 🧼
           name: Transmisja
           url: https://transmisja.radioaktywne.pl
-        - emoji: 📅
+        - color: ra-green
+          emoji: 📅
           name: Operacje
           url: https://operacje.radioaktywne.pl
-        - emoji: 📝
+        - color: ra-green
+          emoji: 📝
           name: Redakcja
           url: https://redakcja.radioaktywne.pl
       debug: false
